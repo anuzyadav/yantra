@@ -1,0 +1,9 @@
+{
+  "name": "yantra",
+  "version": "1.0.0",
+  "description": "A small language, its compiler and the machine that runs it",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test test.mjs", "start": "python3 -m http.server 8000" }
+}
